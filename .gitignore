@@ -1,0 +1,29 @@
+
+# Secrets - never commit
+.env
+*.env
+serviceAccountKey*.json
+*firebase-adminsdk*.json
+key.properties
+*.jks
+*.keystore
+
+# Python backend
+venv/
+.venv/
+__pycache__/
+
+# Android local
+local.properties
+.gradle/
+
+# Project-specific exclusions
+.idea/
+Smart_pantry/Smart_pantry/lib/config/api_keys.dart
+smart_pantry_backend/temp.jpg
+*.pptx
+SMART_PANTRY_INTERVIEW_*.md
+
+# Files containing hardcoded keys (temporary)
+Smart_pantry/Smart_pantry/lib/services/recipe_api_service.dart
+smart_pantry_backend/routes/recipes.py
